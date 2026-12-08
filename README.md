@@ -55,3 +55,14 @@ The pairing window is a physical enrollment control, not cryptographic authentic
 The parent project's ESP32-CAM manager uses TFT GPIO14 (SCK), GPIO13 (MOSI), GPIO15 (CS), and GPIO2 (DC). On AI Thinker ESP32-CAM, these overlap SD_MMC CLK/CMD/D0/D3; SD_MMC 1-bit also needs GPIO14/15/2. The card slot cannot operate with that TFT wiring.
 
 See `protocol.md` for packet examples, error behavior, and extension rules.
+
+## Vita Air Android App（公開原始碼）
+
+完整手機 App 原始碼與 UI 已加入 [`phone_app/`](phone_app/README.md)，包含 Flutter 畫面、Android Bluetooth Classic SPP 橋接、事件記錄、通知與圖示資源。App 版本為 `1.3.2+15`，該目錄採用 [MIT 授權](phone_app/LICENSE)。
+
+- [App 建置與使用說明](phone_app/README.md)
+- [UI 結構](phone_app/docs/ui.md)
+- [App／管理器指令介面](phone_app/docs/app-interface.md)
+- [給 AI 開發工具的 AGENTS.md](phone_app/AGENTS.md)
+
+App 需要相容的 Vita Air SPP 管理器韌體；本儲存庫的 Arduino 接收範例不是完整 SPP 管理器。App 的 MIT 授權僅涵蓋 `phone_app/` 目錄，不改變既有協議及範例的授權狀態。

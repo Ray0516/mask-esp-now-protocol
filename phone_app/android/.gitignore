@@ -1,0 +1,8 @@
+/.gradle/
+/local.properties
+/captures/
+.cxx/
+GeneratedPluginRegistrant.java
+key.properties
+**/*.keystore
+**/*.jks
